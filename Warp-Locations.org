@@ -24,5 +24,5 @@ To create a random warp location:
 *** Notes:
 + The range is in chunks, not blocks.  This is intentional.
 + The minimum range is 1 chunk.
-+ Names given to teleport locations should be kept short but meaningful.
++ Names given to teleport locations should be kept short but meaningful.  The name must fit on a sign.
 + The location information is stored in the =pathways.cfg= file.  This information will persist even if the world save is deleted.  When starting a new world these locations should be reviewed to ensure they still make sense.
