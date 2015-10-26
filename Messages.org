@@ -1,1 +1,17 @@
 The following messages can be given in the chat window during play:
+
+**** Teleport to <dimension>, x, y, z
+The player has been successfully teleported to the indicated location.
+
+**** Diffuse energy at the target location prevents teleport.
+The mod was unable to find a suitable landing location in the selected target chunk.  The player must attempt teleport again.
+
+**** The energy of the dimension is too fragile for teleport.
+The dimension is not loaded by the server.
+
+**** The mount would surely die if you attempt the teleport.
+The player must dismount from their ride in order to teleport.  Teleport cannot be performed while riding horses or in mine carts.
+
+**** You must wait a bit longer before another teleport.
+The player is still in the cool down period between teleports.
+
