@@ -1,0 +1,57 @@
+Below is an example pathways.cfg file.  Your file may look different depending on how the modpack is configured.
+
+#+BEGIN_EXAMPLE
+# Configuration file
+
+commands {
+
+    teleport {
+        # Alias names for the /teleport command [default: port,tele]
+        S:"Command Alias"=port,tele
+
+        # Restrict teleport command to ops [default: true]
+        B:"Op Only"=true
+    }
+
+    configure {
+        # Alias names for the /tconfigure command [default: tconfig,tc]
+        S:"Command Alias"=tconfig,tc
+
+        # Restrict configure command to ops [default: true]
+        B:"Op Only"=true
+    }
+
+}
+
+
+global {
+    # Allow teleport landings in water [default: false]
+    B:"Allow Water Landings"=false
+
+    # Max attempts at teleport for a given execution [range: 1 ~ 10, default: 5]
+    I:"Max Teleport Attempts"=5
+    S:"Teleport Command Name"=port
+
+    # Wait time between attempts in seconds [range: 0 ~ 60, default: 10]
+    I:"Wait Between Attempts"=200
+}
+
+
+logging {
+    # Enables/disables debug logging of the mod [default: false]
+    B:"Enable Debug Logging"=false
+
+    # Enables/disables online version checking [default: true]
+    B:"Enable Online Version Check"=true
+}
+
+
+targets {
+    S:entries <
+        WARP,Fred,0,4,64,2
+        WARP,NewLocLoc,0,-7,63,0
+        WARP,test,0,0,200,0
+        RANDOM,testTest,0,4,64,2,1,5
+     >
+}
+#+END_EXAMPLE
