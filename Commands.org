@@ -21,7 +21,7 @@ To teleport to a location:
 
 The following options are available in the =pathway.cfg= file:
 
-=+BEGIN_EXAMPLE
+#+BEGIN_EXAMPLE
 commands {
 
     teleport {
@@ -41,4 +41,4 @@ commands {
     }
 
 }
-=+END_EXAMPLE
+#+END_EXAMPLE
