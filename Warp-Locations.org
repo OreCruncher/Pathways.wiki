@@ -21,7 +21,7 @@ To create a random warp location:
 
 3. A message indicating successful creation will be seen in the chat window.
 
-Notes:
+*** Notes:
 + The range is in chunks, not blocks.  This is intentional.
 + The minimum range is 1 chunk.
 + Names given to teleport locations should be kept short but meaningful.
