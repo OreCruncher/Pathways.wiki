@@ -4,6 +4,24 @@ There are two types of teleport locations that can be configured:
 + Random: This is random location around a central point.  A location within range is randomly selected and the player is teleported.
 
 *** Warp Teleport
+To create a warp location:
 
+1. Stand at the location where you want the teleport to go.
+
+2. Execute the command =/tconfigure add <name>= where =<name>= is the name you want to give the location.
+
+3. A message indicating successful creation will be seen in the chat window.
 
 *** Random Teleport
+To create a random warp location:
+
+1. Stand at the location where you want the teleport to go.
+
+2. Execute the command =/tconfigure add <name> <minRange> <maxRange>= where =<name>= is the name you want to give the location, =minRange= is the minimum number of chunks to teleport, and =maxRange= is the maximum number of chunks to teleport.
+
+3. A message indicating successful creation will be seen in the chat window.
+
+Notes:
++ The range is in chunks, not blocks.  This is intentional.
++ The minimum range is 1 chunk.
++ Names given to teleport locations should be kept short but meaningful.
