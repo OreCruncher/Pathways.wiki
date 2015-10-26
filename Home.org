@@ -10,3 +10,7 @@ There are two types of teleport locations that can be configured:
 + Random: This is random location around a central point.  A location within range is randomly selected and the player is teleported.
 
 More information about these types of teleports can be found in the links to the right of the page.
+
+Players that have OP (creative) permissions can place Teleport signs in the world.  When used (right-clicked) by a player it will teleport the player based on the teleport location configured on the sign.  Information on how to configure teleport signs can be found in links to the right of the page.
+
+Commands can be restricted to players that have been given OP privileges.  This gives a server owner a degree of control as to how the mod is used.  Information on commands and how they are used are found in the links to the right of the page.
