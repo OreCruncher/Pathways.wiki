@@ -9,3 +9,7 @@
 + [[https://github.com/OreCruncher/Pathways/wiki/Commands][Commands]]
 + [[https://github.com/OreCruncher/Pathways/wiki/Warp-Locations][Warp Locations]]
 + [[https://github.com/OreCruncher/Pathways/wiki/Teleport-Signs][Teleport Signs]]
++ [[https://github.com/OreCruncher/Pathways/wiki/pathways.cfg][pathways.cfg]]
+
+*Miscellaneous*
+
