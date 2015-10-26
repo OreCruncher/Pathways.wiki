@@ -1,1 +1,19 @@
-The follow commands are available:
+*** /tconfigure
+
+To list existing teleport locations:
+=/tconfigure list=
+
+To add a warp location:
+=/tconfigure add <name>=
+
+To add a random teleport location:
+=/tconfigure add <name> minRange maxRange=
+
+To delete a teleport location:
+=/tconfigure remove <name>=
+
+*** /teleport
+
+To teleport to a location:
+
+=/teleport <name>=
