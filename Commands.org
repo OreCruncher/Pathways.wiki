@@ -16,3 +16,29 @@ To delete a teleport location:
 
 To teleport to a location:
 =/teleport <name>=
+
+*** Command Configuration
+
+The following options are available in the =pathway.cfg= file:
+
+=+BEGIN_EXAMPLE
+commands {
+
+    teleport {
+        # Alias names for the /teleport command [default: port,tele]
+        S:"Command Alias"=port,tele
+
+        # Restrict teleport command to ops [default: true]
+        B:"Op Only"=true
+    }
+
+    configure {
+        # Alias names for the /tconfigure command [default: tconfig,tc]
+        S:"Command Alias"=tconfig,tc
+
+        # Restrict configure command to ops [default: true]
+        B:"Op Only"=true
+    }
+
+}
+=+END_EXAMPLE
