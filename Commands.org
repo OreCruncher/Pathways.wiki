@@ -42,3 +42,5 @@ commands {
 
 }
 #+END_EXAMPLE
+
+Note that by default the commands are restricted to OP/creative players only.  In general it is intended for regular players to teleport by interacting with teleport signs.
