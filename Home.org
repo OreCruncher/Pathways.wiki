@@ -1,5 +1,5 @@
 *** Welcome to Pathways!
-
+[[https://raw.githubusercontent.com/OreCruncher/Pathways/master/docs/images/splash.png]]
 Pathways is a Minecraft Forge mod that provides warp and random teleport services.  It is only necessary to install the mod server side to provide teleportation services, though if included in a modpack the a player can use them in SP worlds.
 
 Players may be familiar with server side plugins available on Bukkit, Cauldron, or Spigot servers that allow the player to teleport.  This Forge mod does similar things.  The main difference is that this is a 100% pure Forge mod meaning that Bukkit, Cauldron, or Spigot is not required.  This mod can be incorporated into modpacks, or be installed as a server side mod.  The mod can also be used for standalone play as well as LAN.
