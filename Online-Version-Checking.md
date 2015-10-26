@@ -1,0 +1,17 @@
+When Pathways is loaded it will start a background process to determine whether it's version is the newest available.  It does this by reading information from the Pathways central repository and comparing it against it's version information.  If the mod is not the current version, a message will be given to the player when they login to a *local* world.
+
+[[https://raw.githubusercontent.com/OreCruncher/ThermalRecycling/master/docs/images/version_update.png]]
+
+The text between the square brackets ("[ ]") is clickable.  When clicked it will offer to open up the Internet browser at the Pathways homepage on CurseForge.
+
+The online checking behavior can be disabled by changing the configuration file:
+
+#+BEGIN_EXAMPLE
+    # Enables/disables online version checking [default: true]
+    B:"Enable Online Version Check"=true
+#+END_EXAMPLE
+
+*** Notes
++ Message is only displayed when logging into a private world.  Will not trigger when logging into a server.
++ Version check only activates when running a client.  Does not run when the mod is activated on a server.
++ ALPHA versions of the mod do not count as a "newer" version.
