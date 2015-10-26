@@ -6,4 +6,4 @@
 
 *Configuration*
 
-+[[https://github.com/OreCruncher/Pathways/wiki/Teleport-Signs][Teleport Signs]]
++ [[https://github.com/OreCruncher/Pathways/wiki/Teleport-Signs][Teleport Signs]]
