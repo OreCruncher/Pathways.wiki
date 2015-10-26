@@ -1,0 +1,17 @@
+Regular Minecraft wooden signs can be configured to act as teleport triggers when interacted with by players.  The ability to place and configure these signs are restricted to players that have OP (creative) privileges.
+
+To create a teleport sign the following steps must be followed:
+
+1. Create a teleport target location if one does not already exist.
+
+2.  Place a wooden sign in the world.  The sign can be free standing on the ground or mounted on a wall.
+
+3.  Enter =[Teleport]= as the first line of text for the sign.
+
+4.  Enter the name of the =Teleport= location created in step 1 as the second line of text.
+
+5.  Click done to finish editing the sign.
+
+6.  Equip a Nether Star and right click the sign.  If things work well the text on the sign will change colors, and the last line of the sign will change to =(Warp)= or =(Random)= based on the teleport location type.
+
+That's it!
