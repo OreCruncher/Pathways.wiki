@@ -15,5 +15,4 @@ To delete a teleport location:
 *** /teleport
 
 To teleport to a location:
-
 =/teleport <name>=
