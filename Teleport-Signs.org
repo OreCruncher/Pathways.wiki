@@ -2,7 +2,7 @@ Regular Minecraft wooden signs can be configured to act as teleport triggers whe
 
 To create a teleport sign the following steps must be followed:
 
-1. Create a teleport target location if one does not already exist.
+1. [[https://github.com/OreCruncher/Pathways/wiki/Warp-Locations][Create a teleport target location]] if one does not already exist.
 
 2.  Place a wooden sign in the world.  The sign can be free standing on the ground or mounted on a wall.
 
