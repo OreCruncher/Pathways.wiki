@@ -2,3 +2,4 @@ General
 
 + [[https://github.com/OreCruncher/Pathways/wiki/Installation][Installation]]
 + [[https://github.com/OreCruncher/Pathways/wiki/License][License]]
++ [[https://github.com/OreCruncher/Pathways/wiki/Online-Version-Checking][Online Version Checking]]
