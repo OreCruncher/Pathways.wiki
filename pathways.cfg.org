@@ -9,6 +9,9 @@ commands {
         # Alias names for the /teleport command [default: port,tele]
         S:"Command Alias"=port,tele
 
+        # Enable /teleport command [default: true]
+        B:"Enable Command"=true
+
         # Restrict teleport command to ops [default: true]
         B:"Op Only"=true
     }
@@ -16,6 +19,9 @@ commands {
     configure {
         # Alias names for the /tconfigure command [default: tconfig,tc]
         S:"Command Alias"=tconfig,tc
+
+        # Enable /tconfigure command [default: true]
+        B:"Enable Command"=true
 
         # Restrict configure command to ops [default: true]
         B:"Op Only"=true
@@ -28,11 +34,30 @@ global {
     # Allow teleport landings in water [default: false]
     B:"Allow Water Landings"=false
 
-    # Max attempts at teleport for a given execution [range: 1 ~ 10, default: 5]
+    # Max attempts at teleport for a given execution [range: 1 ~ 100, default: 5]
     I:"Max Teleport Attempts"=5
 
-    # Wait time between attempts in seconds [range: 0 ~ 60, default: 10]
-    I:"Wait Between Attempts"=200
+    # Wait time between attempts in seconds [range: 0 ~ 900, default: 10]
+    I:"Wait Between Attempts"=10
+
+    # v1.0.2.0BETA+
+    "player death" {
+        # Ignore player bed position when respawning [default: false]
+        B:"Ignore Bed"=false
+
+        # Teleport target for when a player dies/respawns [default: ]
+        S:Target=City
+    }
+
+    # v1.0.2.0BETA+
+    "player join" {
+        # Only when new players join, not returning old players [default: true]
+        B:"Only New Players"=true
+
+        # Teleport target for when a new player joins [default: ]
+        S:Target=TheWild
+    }
+
 }
 
 
@@ -47,10 +72,12 @@ logging {
 
 targets {
     S:entries <
+        WARP,City,0,1,64,8
         WARP,Fred,0,4,64,2
         WARP,NewLocLoc,0,-7,63,0
         WARP,test,0,0,200,0
-        RANDOM,testTest,0,4,64,2,1,5
+        RANDOM,testtest,0,-8074,67,-4334,100,400
+        RANDOM,TheWild,0,-3,63,2,100,10000
      >
 }
 #+END_EXAMPLE
